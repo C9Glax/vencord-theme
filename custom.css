@@ -42,7 +42,11 @@ div[class*="actionButtons"] > button:nth-last-child(3),
 /* Now playing on friendslist */
 [class*="nowPlayingColumn"], 
 /* Friendslist "friends" */
-div[class*="upperContainer"] > div[class*="children"] > :not(:last-child)
+div[class*="upperContainer"] > div[class*="children"] > :not(:last-child),
+/* Server list "Discover" */
+div[role="tree"] div[class*="listItem"]:has(div[aria-label="Discover"]),
+/* Friendcount */
+#vc-friendcount
 {
     display: none;
 }
