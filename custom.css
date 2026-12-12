@@ -1,3 +1,9 @@
+:root {
+    --customFont: 'JetBrains Mono';
+    --font-primary: var(--customFont);
+    --font-display: var(--customFont);
+}
+
 /* Make pseudonyms small */
 .vc-smyn-suffix {
     font-size: .5rem;
