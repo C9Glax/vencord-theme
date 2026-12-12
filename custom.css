@@ -4,96 +4,11 @@
     --font-display: var(--customFont);
 }
 
-::placeholder,
-body,
-button,
-input,
-select,
-textarea {
+* {
     font-family: var(--customFont) !important;
 }
 
 /* Make pseudonyms small */
 .vc-smyn-suffix {
-    font-size: .6875rem;
-}
-
-/* Nitro */
-ul[aria-label="Direct Messages"]> :nth-child(3),
-/* shop */
-ul[aria-label="Direct Messages"]> :nth-child(4),
-/* quests */
-ul[aria-label="Direct Messages"]> :nth-child(6),
-div[aria-label="Send a gift"],
-div[aria-label="Apps"],
-div[aria-label="Discover"],
-/* Boost goal */
-.container__0d0f9,
-/* Activity */
-.actionButtons_e131a9 > :nth-child(5),
-.wrapper__1405b > :nth-child(2) > :nth-child(2),
-/* Soundboard */
-.actionButtons_e131a9 > :nth-child(7),
-.wrapper__1405b > :nth-child(2) > :nth-child(3),
-/* Friends tab double heading */
-main[aria-label="Friends"]>section[role="navigation"]>div>div> :not([role="tablist"]) 
-{
-    display: none !important;
-}
-
-/* Profile */
-/* Image */
-.user-profile-sidebar>div> :first-child> :nth-child(2) {
-    margin-top: 20px;
-    min-height: 110px;
-}
-
-.user-profile-sidebar>div> :first-child> :nth-child(2)> :first-child {
-    display: none;
-}
-
-.user-profile-sidebar :where(.avatar__75742),
-.user-profile-sidebar .container_ab8609 {
-    top: initial;
-}
-
-/* Inline speaker icon */
-.user-profile-sidebar>div> :first-child> :nth-child(3)> :first-child> :first-child> :first-child>div {
-    display: flex;
-    gap: 8px;
-}
-
-/* Expanded Server folder */
-/* Hide background */
-.vc-betterFolders-sidebar div[aria-label="Servers"] > div > :first-child {
-    display: none;
-}
-.vc-betterFolders-sidebar div[aria-label="Servers"] > div > :nth-child(2) {
-    margin-bottom: 4px;
-}
-/* Server list */
-/* Add opened folder indicator */
-.sidebar__5e434 > nav[aria-label="Servers sidebar"] div[aria-label="Servers"] div[role="treeitem"][aria-expanded="true"] ::before {
-    content: '';
-    width: 3px;
-    height: 70%;
-    position: absolute;
-    left: -6px;
-    top: 5%;
-    background-color: var(--text-strong);
-}
-/* Make folder icons same size as server icons */
-.folderGroup__48112 > .listItem__650eb .folderHeader__48112 {
-    width: 40px;
-    height: 40px;
-}
-.folderGroup__48112 > .listItem__650eb .wrapper_cc5dd2 > svg {
-    width: 40px;
-    height: 40px;
-}
-
-.message__5126c.mentioned__5126c::before,
-.replying__5126c::before,
-.ephemeral__5126c::before {
-    left: 0;
+    font-size: .5rem;
 }
