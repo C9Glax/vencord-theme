@@ -1,14 +1,35 @@
-:root {
-    --customFont: 'JetBrains Mono';
-    --font-primary: var(--customFont);
-    --font-display: var(--customFont);
+/* Make pseudonyms small */
+.vc-smyn-suffix {
+    font-size: .5rem;
 }
 
 * {
     font-family: var(--customFont) !important;
 }
 
-/* Make pseudonyms small */
-.vc-smyn-suffix {
-    font-size: .5rem;
+/* Channels */
+[aria-label="Direct Messages"] > li:has([class*="linkButton_zln_tS"]),
+[aria-label="Direct Messages"] > * > li:has([class*="linkButton_zln_tS"]),
+[aria-label="Direct Messages"] > [aria-hidden="true"],
+[aria-label="Direct Messages"] > [class*="sectionDivider"],
+[aria-label="Private channels"] > [class*="searchBar"],
+/* Chatbox buttons */
+[class*="channelTextArea"] [class*="buttons"] > :not([class*="expression-picker"]),
+/* Server channel bar */
+/* Banner image */
+[class*="animatedContainer"],
+[aria-label="Channels"] > [aria-hidden="true"],
+[aria-label="Channels"] > div[style="height: 12px;"],
+/* Boost goal */
+.container_BFMMcK,
+/* Call */
+/* Join activity bs */
+[class*="videoGridWrapper"] > div > div > div[class*="row"]:has([class*="singleUserRoot"]),
+/* Soundboard */
+[class*="videoControls"] [class*="centerControls"] div[class*="buttonSection"] div:has(button[aria-label="Open Soundboard"]),
+/* Activity */
+[class*="videoControls"] [class*="centerControls"] div[class*="buttonSection"] div:has(button[aria-label="Start An Activity"])
+{
+    display: none;
+    border: 1px solid red;
 }
