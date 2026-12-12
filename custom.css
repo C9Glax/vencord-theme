@@ -39,6 +39,6 @@
 /* Soundboard */
 div[class*="actionButtons"] > div:has(button[aria-label="Open Soundboard"]),
 /* Activity */
-div[class*="actionButtons"] > button[aria-describedby="_r_1p_"] {
+div[class*="actionButtons"] > button:nth-last-child(3) {
     display: none;
 }
