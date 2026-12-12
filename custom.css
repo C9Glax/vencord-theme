@@ -42,3 +42,12 @@ div[class*="actionButtons"] > div:has(button[aria-label="Open Soundboard"]),
 div[class*="actionButtons"] > button:nth-last-child(3) {
     display: none;
 }
+
+/* Tabs fix */
+div[data-layer="base"] > div > div > div[class*="bar"] {
+    margin-top: 2px;
+    margin-bottom: 10px;
+}
+div[data-layer="base"] > div > div {
+    grid-template-rows: [top] 44px [titleBarEnd] min-content [noticeEnd] 1fr [end];
+}
