@@ -25,6 +25,8 @@
 [aria-label="Channels"] > div[style="height: 12px;"],
 /* Boost goal */
 .container_BFMMcK > div,
+/* Server Boosts */
+li:has(div[aria-label="Server Boosts"]),
 /* Call */
 /* Join activity bs */
 [class*="videoGridWrapper"] > div > div > div[class*="row"]:has([class*="singleUserRoot"]),
@@ -36,15 +38,32 @@
 /* Soundboard */
 div[class*="actionButtons"] > div:has(button[aria-label="Open Soundboard"]),
 /* Activity */
-div[class*="actionButtons"] > button:nth-last-child(3) {
+div[class*="actionButtons"] > button:nth-last-child(3),
+/* Now playing on friendslist */
+[class*="nowPlayingColumn"], 
+/* Friendslist "friends" */
+div[class*="upperContainer"] > div[class*="children"] > :not(:last-child)
+{
     display: none;
+}
+
+/* fixes */
+[aria-label="Direct Messages"] {
+    padding-top: 10px;
+}
+div[class*="upperContainer"] > div[class*="toolbar"]{
+    padding: 0;
 }
 
 /* Tabs fix */
 div[data-layer="base"] > div > div > div[class*="bar"] {
     margin-top: 2px;
     margin-bottom: 10px;
+    margin-left: 12px;
 }
 div[data-layer="base"] > div > div {
     grid-template-rows: [top] 44px [titleBarEnd] min-content [noticeEnd] 1fr [end];
+}
+div[class*="backForwardButtons"] {
+    display: none;
 }
